@@ -5,6 +5,7 @@ export const redisClient = new Redis({
     host: "",
     port: 6379,
     password: "",
+    maxRetriesPerRequest: null,
 })
 
 redisClient.on("connect", () => {
